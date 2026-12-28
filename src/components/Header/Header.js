@@ -24,7 +24,7 @@ function  Header() {
             <div className="header-right">
                 <img src={hed_icon_2}/>
                 <div className="divv">
-                    <butto className="btn-hed">Cart</butto>
+                 <button className="btn-hed">Cart</button>
                     <img src={hed_icon_3}/>
                 </div>
                 <img src={hed_icon_4} />
